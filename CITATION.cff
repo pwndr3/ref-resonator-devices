@@ -18,6 +18,5 @@ authors:
     family-names: Koch
   - given-names: Corey Rae H.
     family-names: McRae
-license:
-  - MIT
-  - CERN-OHL-P-2.0
+license: "MIT"
+abstract: "Python generators for superconducting resonator layouts. The code uses MIT and the GDS layouts use CERN-OHL-P-2.0."
