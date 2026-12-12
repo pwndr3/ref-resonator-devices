@@ -7,7 +7,7 @@ Python scripts and GDSII layouts accompanying *Reference superconducting resonat
 | [Quarter-wave](make_designQ.py) | Eight resonators from 4.5 to 7.5 GHz | [quarter-wave.gds](gds/quarter-wave.gds) |
 | [Multi-wave](make_designM.py) | 33rd harmonic near 6 GHz | [multi-wave.gds](gds/multi-wave.gds) |
 
-Both designs use a 7.5 mm square chip, a 6 µm trace, 3 µm gaps and a target coupling quality factor of 500,000. Polygons on layer 1 mark material to remove.
+Both designs use a 7.5 mm square chip, a 6 µm trace, 3 µm gaps and a target coupling quality factor near $5 \times 10^3$. Polygons on layer 1 mark material to remove.
 
 ## Installation
 
