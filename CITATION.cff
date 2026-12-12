@@ -1,23 +1,23 @@
-cff-version: 1.2.0
-message: "Please cite the paper and the software version you used."
-title: "Reference superconducting resonator devices for comparative materials-related loss characterization"
+cff-version: 1.1.0
+message: "If you use this software, please cite it as below."
 authors:
-  - given-names: André
-    family-names: Vallières
-    orcid: "https://orcid.org/0000-0003-0769-8432"
-  - given-names: Wei-Ren
-    family-names: Syong
-  - given-names: Douglas A.
-    family-names: Bennett
-  - given-names: Joel N.
-    family-names: Ullom
-  - given-names: Anna
-    family-names: Grassellino
-  - given-names: Yao
-    family-names: Lu
-  - given-names: Jens
-    family-names: Koch
-  - given-names: Corey Rae H.
-    family-names: McRae
-license: "MIT"
-abstract: "Python generators for superconducting resonator layouts. The code uses MIT and the GDS layouts use CERN-OHL-P-2.0."
+  - family-names: Vallières
+    given-names: André
+    orcid: https://orcid.org/0000-0003-0769-8432
+  - family-names: Syong
+    given-names: Wei-Ren
+  - family-names: Bennett
+    given-names: Douglas A.
+  - family-names: Ullom
+    given-names: Joel N.
+  - family-names: Grassellino
+    given-names: Anna
+  - family-names: Lu
+    given-names: Yao
+  - family-names: Koch
+    given-names: Jens
+  - family-names: McRae
+    given-names: Corey Rae H.
+title: "Reference superconducting resonator devices for comparative materials-related loss characterization"
+version: v1.0.0
+date-released: 2026-12-12
