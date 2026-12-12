@@ -1,5 +1,7 @@
 # Reference superconducting resonator devices
 
+[![DOI](https://zenodo.org/badge/github/1494361009.svg)](https://doi.org/10.5281/zenodo.25136558)
+
 Python scripts and GDSII layouts accompanying *Reference superconducting resonator devices for comparative materials-related loss characterization*.
 
 | Design | Default frequencies | Layout |
