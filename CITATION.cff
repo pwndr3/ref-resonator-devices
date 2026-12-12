@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the paper and the software version you used."
+title: "Reference superconducting resonator devices for comparative materials-related loss characterization"
+authors:
+  - given-names: André
+    family-names: Vallières
+  - given-names: Wei-Ren
+    family-names: Syong
+  - given-names: Douglas A.
+    family-names: Bennett
+  - given-names: Joel N.
+    family-names: Ullom
+  - given-names: Anna
+    family-names: Grassellino
+  - given-names: Yao
+    family-names: Lu
+  - given-names: Jens
+    family-names: Koch
+  - given-names: Corey Rae H.
+    family-names: McRae
+license:
+  - MIT
+  - CERN-OHL-P-2.0

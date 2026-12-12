@@ -1,0 +1,64 @@
+Design,Start or target (GHz),Stop (GHz),Resonators or N,Qc in frequency order,Export,Details
+Quarter-wave,4.5,7.5,8,500000,Yes,
+Quarter-wave,4.5,7.5,8,100000,Yes,
+Quarter-wave,4.5,7.5,8,1000000,Yes,
+Quarter-wave,4.5,7.5,8,50000,Yes,
+Quarter-wave,4.5,7.5,8,10000,Yes,
+Quarter-wave,4.5,7.5,8,2000000,No,Invalid coupling length at 7.071 GHz. Decrease Qc or the frequency.
+Quarter-wave,5,7,8,500000,Yes,
+Quarter-wave,4,8,8,500000,Yes,
+Quarter-wave,3,6,8,500000,No,Component r0 extends into the dicing lanes or outside the chip.
+Quarter-wave,6,9,8,500000,Yes,
+Quarter-wave,2,5,8,500000,No,Component r0 extends into the dicing lanes or outside the chip.
+Quarter-wave,4.5,7.5,8,800000 100000 700000 200000 600000 300000 500000 400000,Yes,
+Quarter-wave,4.5,7.5,4,500000,Yes,
+Quarter-wave,4.5,7.5,6,500000,No,"When rearranging frequencies, the number of resonators (6) should be divisible by 4."
+Quarter-wave,4.5,7.5,12,500000,Yes,
+Quarter-wave,4.5,7.5,16,500000,Yes,
+Quarter-wave,4.5,7.5,20,500000,No,Check for overlapping or broken gaps near r0_coupler.
+Quarter-wave,4.5,7.5,24,500000,No,Check for overlapping or broken gaps near r0_coupler.
+Quarter-wave,4.5,7.5,28,500000,No,Check for overlapping or broken gaps near r0_coupler.
+Quarter-wave,4.5,7.5,32,500000,No,Check for overlapping or broken gaps near r0_coupler.
+Quarter-wave,4.5,7.5,40,500000,No,Check for overlapping or broken gaps near r0_coupler.
+Quarter-wave,6,6,8,500000,Yes,Identical frequencies
+Quarter-wave,4,8,8,10000,Yes,
+Quarter-wave,4,8,8,1000000,Yes,
+Quarter-wave,3.5,7,8,500000,No,Component r0 extends into the dicing lanes or outside the chip.
+Quarter-wave,4.5,7.5,8,5000,No,The feedline is broken or shorted to ground.
+Quarter-wave,4.5,7.5,8,1000,No,Component r0_coupler extends into the dicing lanes or outside the chip.
+Quarter-wave,5,7,16,50000,No,Check for overlapping or broken gaps near r2_coupler.
+Multi-wave,6,,33,500000,Yes,
+Multi-wave,6,,33,100000,Yes,
+Multi-wave,6,,33,1000000,Yes,
+Multi-wave,6,,33,50000,Yes,
+Multi-wave,6,,33,10000,No,Component r_coupler extends into the dicing lanes or outside the chip.
+Multi-wave,6,,33,2000000,Yes,
+Multi-wave,5,,33,500000,No,Component r extends into the dicing lanes or outside the chip.
+Multi-wave,7,,33,500000,Yes,
+Multi-wave,4.5,,33,500000,No,Component r extends into the dicing lanes or outside the chip.
+Multi-wave,7.5,,33,500000,Yes,
+Multi-wave,4,,33,500000,No,Component r extends into the dicing lanes or outside the chip.
+Multi-wave,8,,33,500000,Yes,
+Multi-wave,6,,31,500000,Yes,
+Multi-wave,6,,35,500000,Yes,
+Multi-wave,6,,25,500000,Yes,
+Multi-wave,6,,39,500000,No,Component r extends into the dicing lanes or outside the chip.
+Multi-wave,6,,32,500000,No,NUM_SECTIONS should be a positive odd integer.
+Multi-wave,6,,7,500000,No,Decrease `half_length_below_pads` or increase `resonator_length`.
+Multi-wave,6,,55,500000,No,Component r extends into the dicing lanes or outside the chip.
+Multi-wave,5.25,,33,500000,No,Component r extends into the dicing lanes or outside the chip.
+Multi-wave,5.5,,33,500000,Yes,
+Multi-wave,5.75,,33,500000,Yes,
+Multi-wave,6,,33,25000,Yes,
+Multi-wave,6,,37,500000,Yes,
+Multi-wave,6,,33,20000,No,Component L_first has a segment too short for the specified fillet.
+Multi-wave,5.5,,33,25000,Yes,
+Multi-wave,6,,33,22000,Yes,
+Multi-wave,6,,33,21000,Yes,
+Multi-wave,6,,33,19000,No,Component L_first has a segment too short for the specified fillet.
+Multi-wave,6,,33,15000,No,Component L_first has a segment too short for the specified fillet.
+Multi-wave,6,,19,500000,Yes,
+Multi-wave,6,,21,500000,Yes,
+Multi-wave,6,,23,500000,Yes,
+Multi-wave,8,,25,500000,Yes,
+Multi-wave,7,,37,50000,Yes,
